@@ -29,5 +29,5 @@ Two other important parameters affect DEM generation:
 Example of how to generate a DTM:
 
 ```bash
-docker run -ti --rm -v /my/project:/datasets/code <my_odm_image> --project-path /datasets --dtm --dem-resolution 2 --smrf-threshold 0.4 --smrf-window 24
+docker run -ti --rm -v /my/project:/datasets/code webodm/odx --project-path /datasets --dtm --dem-resolution 2 --smrf-threshold 0.4 --smrf-window 24
 ```
