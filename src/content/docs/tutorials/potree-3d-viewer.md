@@ -22,7 +22,7 @@ A minimap can be opened by clicking the button on the lower left corner. Double-
 
 #### Reorient and Set Scale
 
-Models that are not georeferenced can be tilted or have the wrong size. For these models, two more tools are displayed.
+Models that are not georeferenced can be tilted or have the wrong scale. For these models, two more tools are displayed.
 
 **Reorient** sets which way is up. Click on 3 points to define a plane. Move the mouse to flip the red arrow to the side that should be up, then left click to apply.
 
