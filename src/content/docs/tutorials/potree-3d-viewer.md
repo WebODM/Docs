@@ -18,17 +18,17 @@ The viewer has 4 navigation modes:
 
 **Viewpoint** restores the initial view.
 
-A minimap can be opened by clicking the button on the lower left corner. Double-click on the minimap to move the camera there.
+A minimap can be opened by clicking the button on the lower left corner. Double-click the minimap to move the camera there.
 
 #### Reorient and Set Scale
 
 Models that are not georeferenced can be tilted or have the wrong scale. For these models, two more tools are displayed.
 
-**Reorient** sets which way is up. Click on 3 points to define a plane. Move the mouse to flip the red arrow to the side that should be up, then left click to apply.
+**Reorient** sets which way is up. Click 3 points to define a plane. Move the mouse to flip the red arrow to the side that should be up, then left click to apply.
 
 ![Reorient](/images/reorient.webp)
 
-**Set Scale** sets the size of the model. Click on 2 points, type the real distance between them and click "Set Scale".
+**Set Scale** sets the size of the model. Click 2 points, type the real distance between them and click "Set Scale".
 
 ### Display
 
@@ -36,7 +36,7 @@ Models that are not georeferenced can be tilted or have the wrong scale. For the
 
 **X-ray** makes the point cloud semi-transparent.
 
-**Cameras**: Display camera positions. You can also click on a camera icon to display its image.
+**Cameras**: Display camera positions. You can also click a camera icon to display its image.
 
 ![Camera locations](/images/cameras.webp)
 
@@ -58,7 +58,7 @@ When a measurement is finished, the Layer List opens with further information ab
 
 **Height** measures the height or vertical distance between two points.
 
-**Roof Plane** measures the area and pitch of a roof plane. Click on the corners of the roof plane. Right click to finish. You can SHIFT+click on a vertex to create a new plane from an existing vertex. You can CTRL+drag a vertex to move multiple shared vertices. 
+**Roof Plane** measures the area and pitch of a roof plane. Click on the corners of the roof plane. Right click to finish. You can SHIFT+click a vertex to create a new plane from an existing vertex. You can CTRL+drag a vertex to move multiple shared vertices. 
 
 **Perpendicular distance** measures the perpendicular distance between two points.
 
@@ -74,7 +74,7 @@ When a measurement is finished, the Layer List opens with further information ab
 
 ### Annotation
 
-Creates an annotation label on a point of the model. Click on the annotation icon and then click on the desired point. Title, description and link can be edited from the Layer List.
+Creates an annotation label on a point of the model. Click on the annotation icon and then click the desired point. Title, description and link can be edited from the Layer List.
 
 ### Camera
 
@@ -84,7 +84,7 @@ Creates an annotation label on a point of the model. Click on the annotation ico
 
 ![Camera animation](/images/camera_animation.webp)
 
-- **Orbit**: the camera moves on a circle around the model. The yellow line is the camera path. Drag the red points to resize, stretch and rotate the path and the white point to move it. Click "Look At" and then click on the model to choose the point the camera looks at. "Reverse" changes the direction and "Length" sets how much of the circle is traveled.
+- **Orbit**: the camera moves on a circle around the model. The yellow line is the camera path. Drag the red points to resize, stretch and rotate the path and the white point to move it. Click "Look At" and then click the model to choose the point the camera looks at. "Reverse" changes the direction and "Length" sets how much of the circle is traveled.
 - **Views**: the camera moves between the views saved with Point of View, so at least one view is needed. Use the checkboxes to choose which views are included, drag them to change their order and set the seconds to the next view.
 
 For both types, set the duration, check "Loop" to end the animation where it started, then press play to preview it or the record button to save it as a movie.
@@ -95,9 +95,9 @@ For both types, set the duration, check "Loop" to end the animation where it sta
 
 The model can be clipped by selecting an area with a **Clip box** or a **Clip polygon**. Clipping options include **Highlight** / **Clip In** / **Clip Out**
 
-To clip a point cloud, click on the clip box icon, place the box on the model and relocate, redimension and rotate it to contain the desired area. Highlight is set by default as the clipping method. To display only the points contained within the box click on "Clip In", otherwise click on "Clip Out".
+To clip a point cloud, click the clip box icon, place the box on the model and relocate, redimension and rotate it to contain the desired area. Highlight is set by default as the clipping method. To display only the points contained within the box click "Clip In", otherwise click "Clip Out".
 
-To remove the clipping boxes or polygons click on the "Remove all clips" icon.
+To remove the clipping boxes or polygons click the "Remove all clips" icon.
 
 ### Layer List
 
@@ -111,7 +111,7 @@ For instance, select the point cloud to choose the attribute to display, change 
 
 ### Action history
 
-Displays the list of changes made to the scene. Use **Undo** / **Redo** or click on an entry to go back to that point.
+Displays the list of changes made to the scene. Use **Undo** / **Redo** or click an entry to go back to that point.
 
 ### Settings
 
