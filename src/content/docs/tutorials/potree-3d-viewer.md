@@ -52,13 +52,13 @@ When a measurement is finished, the Layer List opens with further information ab
 
 ![Measurement tools](/images/measurement.webp)
 
-**Point** highlights a selected point and displays its XYZ coordinate.
+**Point** highlights a selected point and displays its XYZ coordinates.
 
-**Distance** measures the tridimensional distance of the lines connecting a series of points (two or more).
+**Distance** measures the 3D distance of a series of points.
 
-**Surface area** measures the area formed by a polygon (three or more points).
+**Surface area** measures the area formed by a polygon.
 
-**Circle** measures the radius and circumference of a circle formed by three points.
+**Circle** measures the radius and circumference of a circle.
 
 **Height** measures the height or vertical distance between two points.
 
@@ -66,7 +66,7 @@ When a measurement is finished, the Layer List opens with further information ab
 
 **Perpendicular distance** measures the perpendicular distance between two points.
 
-**Angle** measures the tridimensional angle formed by the lines connecting 3 points.
+**Angle** measures the angle formed by the lines connecting 3 points.
 
 **Azimuth** measures the azimuthal angle of a line formed by two points. The angle is measured in degrees, clockwise from 0 to 360 and starting from the geographical north.
 
@@ -143,6 +143,3 @@ WebODM's 3D viewer ships with state-of-the-art VR capabilities. When WebODM is i
 
 ![Textured model](/images/vr.webp)
 
-### Other
-
-The buttons on the lower right corner can be used to change units, download assets, take a snapshot, share the model and switch to the 2D map.
