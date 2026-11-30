@@ -125,7 +125,7 @@ Displays the list of changes made to the scene. Use **Undo** / **Redo** or click
 
 **Display**: Choose the background, perspective or orthographic camera and the field of view.
 
-**Point Cloud**: The point budget is the limit of points drawn at once. Lower is faster, higher is more detailed. Old and less capable machines would benefit from a lower point budget. Point size and shape can also be changed. Eye-Dome Lighting shades points by depth, which accentuates the shapes of objects. It is enabled by default and can be modified by adjusting strength and radius. High Quality blends overlapping points for a smoother image, but is slower.
+**Point Cloud**: The point budget is the limit of points drawn at once. Lower is faster, higher is more detailed. Point size and shape can also be changed. Eye-Dome Lighting shades points by depth, which accentuates the shapes of objects. It is enabled by default and can be modified by adjusting strength and radius. High Quality blends overlapping points for a smoother image, but is slower.
 
 **Navigation**: Change camera smoothness and movement speed. It also lists mouse and keyboard controls.
 
