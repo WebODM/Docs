@@ -2,10 +2,6 @@
 title:  Using The 3D Viewer
 ---
 
-The 3D viewer has a toolbar at the top. Click an icon to open its tools.
-
-Changes to the scene (measurements, annotations, animations, clips) are saved automatically.
-
 ### Navigation
 
 ![Navigation controls](/images/navigation.webp)
@@ -143,3 +139,6 @@ WebODM's 3D viewer ships with state-of-the-art VR capabilities. When WebODM is i
 
 ![Textured model](/images/vr.webp)
 
+### Notes
+
+Changes to the scene (measurements, annotations, animations, clips) are saved automatically.
