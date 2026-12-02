@@ -11,6 +11,8 @@ WebODM has several mission planning [plugins](https://plugins.webodm.org) availa
 
 ## Software
 
+Other mission planners that are worth considering:
+
 | Name           | Cost   | Platform   | Link                                                      | Notes                                                            |
 | -------------- | ------ | ---------- | --------------------------------------------------------- | ---------------------------------------------------------------- |
 | QGroundControl | Free   | Mavlink    | [qgroundcontrol.com](https://qgroundcontrol.com)          | Open Source Software                                             |
