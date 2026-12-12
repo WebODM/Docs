@@ -3,6 +3,12 @@ title: VR Support
 template: doc
 ---
 
+:::tip[Try it!]
+
+Open the Sand Key dataset in VR: [Meta Quest](https://www.oculus.com/open_url/?url=https%3A%2F%2Fcloud1.webodm.net%2Fpublic%2Ftask%2F394dea36-124c-4601-9819-d7b7db5a85d0%2F3d%2F%3Fautovr%3D1) | [Other devices](https://cloud1.webodm.net/public/task/394dea36-124c-4601-9819-d7b7db5a85d0/3d/?autovr=1)
+
+:::
+
 The [3D viewer](/tutorials/potree-3d-viewer/) has support for virtual reality. You can walk around models in real scale or display them as small models on a table. You can also take measurements with joysticks or with your bare hands (with supported devices like the Meta Quest).
 
 ![VR Mode](/images/vr-mode.webp)
