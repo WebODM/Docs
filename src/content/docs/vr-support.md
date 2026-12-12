@@ -3,11 +3,11 @@ title: VR Support
 template: doc
 ---
 
-WebODM's [3D viewer](/tutorials/potree-3d-viewer/) has support for virtual reality. You can walk around models in real scale or display them as small models on a table. You can also take measurements with joysticks or with your bare hands (with supported devices like the Meta Quest).
+The [3D viewer](/tutorials/potree-3d-viewer/) has support for virtual reality. You can walk around models in real scale or display them as small models on a table. You can also take measurements with joysticks or with your bare hands (with supported devices like the Meta Quest).
 
 ![VR Mode](/images/vr-mode.webp)
 
-VR is built with [WebXR](https://developer.mozilla.org/en-US/docs/Web/API/WebXR_Device_API/Fundamentals). There is nothing to install, but WebODM must be installed on a server and have SSL enabled.
+The VR system is built with [WebXR](https://developer.mozilla.org/en-US/docs/Web/API/WebXR_Device_API/Fundamentals). There is nothing to install, but WebODM must be installed on a server and have SSL enabled.
 
 <iframe style="width: 100%; height: auto; aspect-ratio: 16 / 9;" src="https://www.youtube-nocookie.com/embed/7q9H2XBwyuA?si=qS3K6g7S8_8i9zil" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
