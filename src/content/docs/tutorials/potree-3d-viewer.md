@@ -135,7 +135,7 @@ Use the buttons on the upper right corner to switch between the point cloud and 
 
 ### VR
 
-WebODM's 3D viewer ships with state-of-the-art VR capabilities. When WebODM is installed on a server with [SSL enabled](/installation/#enable-ssl) (required by WebXR), opening the 3D viewer inside a VR-compatible device will then display a **VR** icon in the top right corner of the toolbar.
+WebODM's 3D viewer ships with state-of-the-art VR capabilities. When WebODM is installed on a server with [SSL enabled](/installation/#enable-ssl) (required by WebXR), opening the 3D viewer inside a VR-compatible device will then display a **VR** icon in the top right corner of the toolbar. See [VR Support](/vr-support/) for details.
 
 ![Textured model](/images/vr.webp)
 

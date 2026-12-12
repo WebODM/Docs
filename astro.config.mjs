@@ -136,6 +136,10 @@ export default defineConfig({
 					slug: 'gaussian-splats'
 				},
 				{
+					label: 'VR Support',
+					slug: 'vr-support'
+				},
+				{
 					label: 'Frequently Asked Questions',
 					slug: 'faq'
 				},
