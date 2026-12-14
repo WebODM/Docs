@@ -152,6 +152,14 @@ When using GCP, absolute accuracy can be improved to 2.5 times GSD for the horiz
 
 At a GSD of 1cm, the accuracy is to that of the RTK GNSS, and is within 1:200 scales according to NSDI & FGDC mapping accuracy standards during sub-optimal conditions (Barry 2013).
 
+### Pixel spacing and checkpoint error
+
+Suppose a downward-facing camera samples 2.0 cm per pixel at 100 m above level ground. A terrace is 35 m higher. At the same camera elevation, with the same lens and image dimensions, the distance to the terrace is 65 m. The estimated ground sampling distance (GSD) on the terrace is 2.0 × 65 / 100 = 1.30 cm per pixel.
+
+Now compare a [checkpoint](#marking-checkpoints) on the terrace with its surveyed position in the same projected coordinate system. If the reconstruction places it 3 cm east and 4 cm north of that position, the horizontal error at this point is √(3² + 4²) = 5 cm.
+
+The GSD describes pixel spacing. The 5 cm error describes one independent check. To assess the whole map, compare additional checkpoints distributed across the project.
+
 ### Aspects Impacting Map Accuracy
 
 **Weather** — Weather conditions have direct impact in the photogrammetry results, so it is important to consider cloud coverage, wind speed, humidity, sun's altitude and other factors influencing the UAV stability and terrain illumination.
@@ -219,4 +227,5 @@ The `geo.txt` file must be created in the base of your project folder or when us
 - Madawalagama, S.L., Munasinghe, N., Dampegama, S.D.P.J. and Samarakoon, L. "Low-cost aerial mapping with consumer grade." 37th Asian Conference on Remote Sensing. Colombo, Sri Lanka, 2016.
 - Mather, Stephen. [OpenDroneMap.](https://community.opendronemap.org/t/the-accuracy-of-webodm-using-rtk-uavs/3937) 2020.
 - Pascual, Manuel S. [GIS Lounge: GIS Data: A Look at Accuracy, Precision, and Types of Errors.](https://www.gislounge.com/gis-data-a-look-at-accuracy-precision-and-types-of-errors/) 2011.
+- Reboot Hub. [Terrain height and pixel spacing example](https://reboot-hub.com/blogs/b2b-wholesale/drone-mapping-gsd-vs-accuracy).
 - Pix4D. ["What is accuracy in an aerial mapping project?"](https://www.pix4d.com/blog/accuracy-aerial-mapping) 2019.
