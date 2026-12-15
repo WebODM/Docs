@@ -28,7 +28,7 @@ If you manually added processing nodes or modified the docker .yml files, just m
 
 ### ODM
 
-[ODM](https://github.com/OpenDroneMap/ODM) is replaced by [ODX](https://github.com/WebODM/ODX). Change the docker image from `opendronemap/odm` to `webodm/odx`:
+The previous lead maintainer of [ODM](https://github.com/OpenDroneMap/ODM) and several contributors have moved their efforts to [ODX](https://github.com/WebODM/ODX) and work continues here. To migrate change the docker image from `opendronemap/odm` to `webodm/odx`:
 
 ```bash
 docker run -ti --rm -v /my/project:/datasets/code webodm/odx --project-path /datasets
@@ -45,6 +45,8 @@ docker run -ti --rm -v /my/project:/datasets/code webodm/odx --project-path /dat
  * ODX supports checkpoints, ODM [does not](https://github.com/OpenDroneMap/ODM/issues/1302)
  * ODX supports GPU feature matching, ODM [does not](https://github.com/OpenDroneMap/ODM/issues/1951)
  * ODX supports 3D tile point clouds, ODM [does not](https://github.com/OpenDroneMap/ODM/issues/2091)
+ * ODX correctly handles radiometrically corrected multispectral and thermal image ranges, ODM does not
+ * ODX has better support for DJI OPK angles and SFM triangulation, ODM [does not](https://github.com/OpenDroneMap/ODM/issues/1967) 
 
 There's [plenty of other improvements and fixes](https://github.com/WebODM/ODX/releases) that have been added to ODX that are missing from ODM.
 
