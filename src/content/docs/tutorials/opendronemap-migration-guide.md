@@ -28,7 +28,7 @@ If you manually added processing nodes or modified the docker .yml files, just m
 
 ### ODM
 
-The previous lead maintainer of [ODM](https://github.com/OpenDroneMap/ODM) and several contributors have moved their efforts to [ODX](https://github.com/WebODM/ODX) and work continues here. To migrate change the docker image from `opendronemap/odm` to `webodm/odx`:
+The previous lead maintainer of [ODM](https://github.com/OpenDroneMap/ODM) and several contributors have moved their efforts to [ODX](https://github.com/WebODM/ODX). To migrate change the docker image from `opendronemap/odm` to `webodm/odx`:
 
 ```bash
 docker run -ti --rm -v /my/project:/datasets/code webodm/odx --project-path /datasets
