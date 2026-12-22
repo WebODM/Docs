@@ -1,5 +1,6 @@
 ---
 title: Flowchart of Options and Flags
+description: "Flowchart of the WebODM processing pipeline, showing where each option and flag is used."
 template: doc
 ---
 ```mermaid

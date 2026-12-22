@@ -1,5 +1,6 @@
 ---
 title: Handling Errors
+description: "How to handle errors and status codes returned by the WebODM API."
 template: doc
 ---
 

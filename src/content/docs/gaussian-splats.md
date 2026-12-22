@@ -1,5 +1,6 @@
 ---
 title: Gaussian Splats
+description: "Create and view gaussian splats from drone images in WebODM using OpenSplat and other software."
 template: doc
 ---
 

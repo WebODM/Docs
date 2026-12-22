@@ -1,5 +1,6 @@
 ---
 title: Using Image Masks
+description: "How to use image masks in WebODM to exclude sky or unwanted areas from the 3D reconstruction."
 ---
 
 People can supply image masks to inform the software to skip reconstruction over certain areas. This is useful for cases where the sky was accidentally included in the input photos from oblique shots, or simply to limit the reconstruction of a single subject.

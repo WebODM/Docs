@@ -1,5 +1,6 @@
 ---
 title: Installation
+description: "How to install WebODM, the free and open source drone mapping software, on Windows, macOS and Linux using the installer or Docker."
 template: doc
 ---
 

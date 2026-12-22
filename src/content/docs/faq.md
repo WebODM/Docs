@@ -1,5 +1,6 @@
 ---
 title: Frequently Asked Questions
+description: "Answers to common WebODM questions: is it free, how it relates to OpenDroneMap, licensing, memory usage, file storage and more."
 template: doc
 ---
 

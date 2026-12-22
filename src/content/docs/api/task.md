@@ -1,5 +1,6 @@
 ---
 title: Task
+description: "WebODM API task reference: fields, status codes, downloads and processing options."
 template: doc
 ---
 

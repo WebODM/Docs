@@ -1,5 +1,6 @@
 ---
 title: OpenDroneMap Migration Guide
+description: "How to migrate from OpenDroneMap to WebODM: switch from ODM to ODX, NodeODM to NodeODX and update docker images and installers."
 ---
 
 :::note

@@ -1,5 +1,6 @@
 ---
 title: Permissions
+description: "How model level and row level permissions work in WebODM."
 template: doc
 ---
 

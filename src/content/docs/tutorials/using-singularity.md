@@ -1,5 +1,6 @@
 ---
 title: Using Singularity
+description: "How to run ODX with Singularity on HPC clusters and machines without root access."
 ---
 
 [Singularity](https://sylabs.io/) is another container platform able to run Docker images. Singularity can be run both on local machines and in instances where the user does not have root access. Instances where a user may not have root privileges include HPC clusters and cloud cluster resources. A container is a single file without anything else to install.

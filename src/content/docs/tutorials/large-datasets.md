@@ -1,5 +1,6 @@
 ---
 title: Large Datasets
+description: "Process thousands of drone images in WebODM with split-merge, locally or across many machines with ClusterODX."
 template: doc
 ---
 

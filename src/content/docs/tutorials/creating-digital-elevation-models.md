@@ -1,5 +1,6 @@
 ---
 title: Creating Digital Elevation Models
+description: "How to create digital surface models (DSM) and digital terrain models (DTM) from drone images with WebODM."
 ---
 
 By default WebODM does not create digital elevation models (DEMs). To create a digital terrain model, make sure to pass the `--dtm` flag. To create a digital surface model, be sure to pass the `--dsm` flag.

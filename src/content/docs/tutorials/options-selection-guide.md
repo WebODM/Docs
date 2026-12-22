@@ -1,5 +1,6 @@
 ---
 title: Options Selection Guide
+description: "Step by step guide to choosing WebODM processing options based on your drone, survey and expected outputs."
 template: doc
 ---
 

@@ -1,5 +1,6 @@
 ---
 title: Contributing
+description: "How to contribute code to WebODM: fork the repository, set up a development environment with Docker and open a pull request."
 template: doc
 ---
 

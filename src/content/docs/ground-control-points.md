@@ -1,5 +1,6 @@
 ---
 title: Ground Control Points
+description: "How to use ground control points (GCPs) in WebODM to improve the accuracy of drone maps, orthophotos and 3D models."
 template: doc
 ---
 

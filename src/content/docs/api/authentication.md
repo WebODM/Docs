@@ -1,5 +1,6 @@
 ---
 title: Authentication
+description: "How to authenticate with the WebODM API using tokens."
 template: doc
 ---
 

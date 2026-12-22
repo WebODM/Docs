@@ -1,5 +1,6 @@
 ---
 title: Plugin Development Guide
+description: "Guide to writing WebODM plugins to add new features to the drone mapping software without keeping a fork."
 template: doc
 ---
 

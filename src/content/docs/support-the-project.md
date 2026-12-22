@@ -1,5 +1,6 @@
 ---
 title: Support the Project
+description: "Ways to support WebODM, the free and open source drone mapping software: funding, testing, translations and documentation."
 template: doc
 ---
 
@@ -32,7 +33,7 @@ If you want to preview your translation work, start WebODM in developer mode:
 
 Then edit the [LOCALES](https://github.com/WebODM/WebODM/blob/master/LOCALES) file to include your translation locale code. Finally, visit the `Developer Tools` panel from WebODM's dashboard and press the `Download and Replace Translation Files` button:
 
-![image](https://user-images.githubusercontent.com/1951843/102927263-a294a100-4464-11eb-956e-888b73dc5b94.png)
+![Developer Tools panel in WebODM](https://user-images.githubusercontent.com/1951843/102927263-a294a100-4464-11eb-956e-888b73dc5b94.png)
 
 The latest translation files from weblate.org will be downloaded and applied to the installation of WebODM.
 

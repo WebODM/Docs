@@ -1,5 +1,6 @@
 ---
 title: Architecture
+description: "How WebODM, NodeODX and ODX fit together to process drone images into maps and 3D models."
 template: doc
 ---
 
