@@ -1,5 +1,6 @@
 ---
 title: OpenDroneMap Migration Guide
+description: "How to migrate from OpenDroneMap to WebODM: switch from ODM to ODX, NodeODM to NodeODX and update docker images and installers."
 ---
 
 :::note
@@ -38,6 +39,7 @@ docker run -ti --rm -v /my/project:/datasets/code webodm/odx --project-path /dat
 
  * ODX is substantially faster
  * ODX is substantially smaller in size to download
+ * ODX runs natively on Apple Silicon, ODM does not
  * ODX will work with all your DJI images, ODM [does not](https://github.com/OpenDroneMap/ODM/issues/2077).
  * ODX will create crack-free 3D models, ODM [does not](https://github.com/OpenDroneMap/ODM/issues/1929)
  * ODX will create 3D tiles in the correct orientation, ODM [does not](https://github.com/OpenDroneMap/ODM/issues/2073)

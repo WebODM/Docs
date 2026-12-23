@@ -1,5 +1,6 @@
 ---
 title: Feedback & Feature Requests
+description: "How to give feedback and request new features for WebODM."
 template: doc
 ---
 

@@ -1,22 +1,31 @@
 ---
-title: Documentation
-description: WebODM's Documentation
+title: WebODM Documentation
+description: Documentation for WebODM, your free and open source drone mapping software. Turn drone images into maps, point clouds, elevation models and 3D models.
 template: doc
+head:
+  - tag: title
+    content: WebODM Documentation - Free Drone Mapping Software
+  - tag: script
+    attrs:
+      type: application/ld+json
+    content: '{"@context":"https://schema.org","@type":"SoftwareApplication","name":"WebODM","description":"Free and open source drone mapping software. Generate georeferenced maps, point clouds, elevation models and textured 3D models from aerial images.","applicationCategory":"MultimediaApplication","operatingSystem":"Windows, macOS, Linux","url":"https://webodm.org","license":"https://www.gnu.org/licenses/agpl-3.0.html","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}'
 ---
 
 import { LinkCard , Card, CardGrid } from '@astrojs/starlight/components';
 
-:::tip[News]
+:::tip[WebODM has officially decoupled from OpenDroneMap!]
 
-WebODM has officially decoupled from OpenDroneMap! Read [the announcement](https://webodm.org/blog/announcement/) and [migration guide](/tutorials/opendronemap-migration-guide/)
+Read [the announcement](https://webodm.org/blog/announcement/) and [migration guide](/tutorials/opendronemap-migration-guide/)
 
 :::
 
-[WebODM](https://github.com/WebODM/WebODM) is a user-friendly, commercial grade software for drone image processing. Generate georeferenced maps, point clouds, elevation models and textured 3D models from aerial images. It supports multiple engines for processing, currently [ODX](https://github.com/WebODM/ODX) and [LGT](https://webodm.net/lgt).
+[WebODM](https://github.com/WebODM/WebODM) is a user-friendly, commercial grade software for drone image proecssing for commercial grade drone image processing. Generate georeferenced maps, point clouds, elevation models and textured 3D models from aerial images. It supports multiple engines for processing, currently [ODX](https://github.com/WebODM/ODX) and [LGT](https://webodm.net/lgt).
 
-![image](https://github.com/user-attachments/assets/aa1c4340-728d-46c3-a8e1-53bcb4851adc)
+WebODM used to be part of the OpenDroneMap project. If you are coming from OpenDroneMap, ODM or NodeODM, see the [OpenDroneMap migration guide](/tutorials/opendronemap-migration-guide/).
 
-![image](https://user-images.githubusercontent.com/1951843/174504753-6869e56e-7b65-4775-bb23-6c1dc256575c.png)
+![WebODM drone mapping software dashboard](https://github.com/user-attachments/assets/aa1c4340-728d-46c3-a8e1-53bcb4851adc)
+
+![WebODM map and 3D model view](https://user-images.githubusercontent.com/1951843/174504753-6869e56e-7b65-4775-bb23-6c1dc256575c.png)
 
 
 ## Getting Started

@@ -1,5 +1,6 @@
 ---
 title: Flying Tips
+description: "Drone flying tips for mapping with WebODM: image overlap, gimbal angles and flight patterns for better orthophotos and 3D models."
 template: doc
 ---
 

@@ -1,5 +1,6 @@
 ---
 title: Mission Planning
+description: "Mission planning software and plugins for capturing drone images to process with WebODM."
 template: doc
 ---
 

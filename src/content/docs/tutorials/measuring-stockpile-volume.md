@@ -1,5 +1,6 @@
 ---
 title: Measuring Stockpiles
+description: "How to measure stockpile volumes from drone images with WebODM, from flight planning to volume calculation."
 ---
 
 ### Fieldwork Planning

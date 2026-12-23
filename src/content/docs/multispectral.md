@@ -1,5 +1,6 @@
 ---
 title: Multispectral and Thermal
+description: "Process multispectral and thermal drone images with WebODM. Supported sensors, radiometric calibration and reflectance orthophotos."
 template: doc
 ---
 

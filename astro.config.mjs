@@ -9,6 +9,7 @@ import starlightOpenAPI, { openAPISidebarGroups } from 'starlight-openapi'
 
 // https://astro.build/config
 export default defineConfig({
+	site: 'https://docs.webodm.org',
 	integrations: [
 		mermaid({
 			theme: 'default',
@@ -16,6 +17,7 @@ export default defineConfig({
 		}),
 		starlight({
 			title: 'WebODM',
+			description: 'Documentation for WebODM, your free and open source drone mapping software.',
 			logo: {
 				src: './src/assets/logo.svg',
 				replacesTitle: true

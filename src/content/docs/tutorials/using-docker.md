@@ -1,5 +1,6 @@
 ---
 title: Using Docker
+description: "Basic Docker commands for running, inspecting and troubleshooting WebODM."
 ---
 
 Since many users employ docker to deploy WebODM, it can be useful to understand some basic commands in order to interrogate the docker instances when things go wrong, or we are curious about what is happening. Docker is a containerized environment intended, among other things, to make it easier to deploy software independent of the local environment. In this way, it is similar to virtual machines.

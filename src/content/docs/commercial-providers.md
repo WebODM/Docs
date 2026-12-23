@@ -1,5 +1,6 @@
 ---
 title: Commercial Providers
+description: "Companies that provide commercial services, support and hosting for WebODM drone mapping software."
 template: doc
 ---
 

@@ -1,5 +1,6 @@
 ---
 title:  Using The 3D Viewer
+description: "How to use WebODM's 3D viewer to navigate, measure and clip point clouds and textured 3D models."
 ---
 
 ### Navigation

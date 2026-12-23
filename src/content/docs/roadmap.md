@@ -1,5 +1,6 @@
 ---
 title: Roadmap
+description: "How new WebODM features are chosen and where to track what is planned."
 template: doc
 ---
 
