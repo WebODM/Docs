@@ -46,7 +46,8 @@ docker run -ti --rm -v /my/project:/datasets/code webodm/odx --project-path /dat
  * ODX supports GPU feature matching, ODM [does not](https://github.com/OpenDroneMap/ODM/issues/1951)
  * ODX supports 3D tile point clouds, ODM [does not](https://github.com/OpenDroneMap/ODM/issues/2091)
  * ODX correctly handles radiometrically corrected multispectral and thermal image ranges, ODM does not
- * ODX has better support for DJI OPK angles and SFM triangulation, ODM [does not](https://github.com/OpenDroneMap/ODM/issues/1967) 
+ * ODX has better support for DJI OPK angles and SFM triangulation, ODM [does not](https://github.com/OpenDroneMap/ODM/issues/1967)
+ * ODX has Windows CUDA acceleration, ODM [does not](https://github.com/OpenDroneMap/ODM/issues/2115)
 
 There's [plenty of other improvements and fixes](https://github.com/WebODM/ODX/releases) that have been added to ODX that are missing from ODM.
 
